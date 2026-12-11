@@ -1,9 +1,20 @@
 {
-  "group_name": "TODO",
+  "group_name": "DeployDaily",
   "members": [
-    {"name": "TODO", "student_id": "TODO", "role": "Infra & Sweep Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Data & Probe Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Core Pipeline Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Stress Test & QA Lead"}
+    {
+      "name": "Hoàng Hải Nam",
+      "student_id": "2A202603694",
+      "role": "Infra & Sweep Lead (kiêm QA & tổng hợp báo cáo)"
+    },
+    {
+      "name": "Vũ Nhật Minh",
+      "student_id": "2A202603711",
+      "role": "Data & Probe Lead (kiêm kiểm thử Abstention)"
+    },
+    {
+      "name": "Phạm Thanh Tùng",
+      "student_id": "2A202603695",
+      "role": "Core Pipeline Lead (kiêm phòng thủ Injection)"
+    }
   ]
 }
